@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <title>Registration Form</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="form-box">
+                <form id="registrationForm">
+                <!----Full Name-->
+                <div class="input-group">
+                    <label for="full name">Full Nmae</label>
+                    <input type="text" id="fullname" placeholder="Enter your Full Name">
+                    <small class="error"></small>
+                </div>
+                <!--Email Address-->
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your Email">
+                        <small class="error"></small>
+                </div>
+                <!--Phone Number-->
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" placeholder="03xxxxxxxxxx">
+                    <small class="error"></small>
+                </div>
+                <!--Password-->
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter Password">
+                    <div id="strength"></div>
+                    <small class="error"></small>
+                </div>
+                <label>
+                    <input type="checkbox" id="showPassword">
+                    Show Password
+                    </label>
+                    <p id="count">0 Characters</p>
+                <!--Confirm Password-->
+                <div class="input-group">
+                    <label for="confirmPassword">Enter Confirm Password</label>
+                    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                    <small class="error"></small>
+                </div>
+                <!--Gender-->
+                <div class="input-group">
+                    <label>Gender</label>
+                    <div class="gender">
+                        <label>
+                            <input type="radio" name="gender">
+                            Male
+                        </label>
+                        <label>
+                            <input type="radio" name="gender">
+                            Female
+                        </label>
+                        <label>
+                            <input type="radio" name="gender">
+                            Another
+                        </label>
+                    </div>
+                </div>
+                <!--Date of Birth-->
+                <div class="input-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob">
+                </div>
+                <!--Country-->
+                <div class="input-group">
+                    <label for="country">Enter your Country</label>
+                    <select id="country">
+                        <option>Select Country</option>
+                        <option>Pakistan</option>
+                        <option>India</option>
+                        <option>Dubai</option>
+                        <option>SriLanka</option>
+                        <option>Saudia Arabia</option>
+                        <option>Singapur</option>
+                        <option>Scotland</option>
+                    </select>
+                </div>
+                <!--Terms-->
+                <div class="terms">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">
+                        I agree to Terms and Conditions
+                    </label>
+                </div>
+                <button type="submit" id="submitBtn">
+                    Register
+                </button>
+                <button type="reset">
+                    Reset
+                </button>
+
+                </form>
+            </div>
+        </div>
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <h2>Registration Successful</h2>
+            <p>Your account has been created successfully.</p>
+            <button onclick="closePopup()">OK</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    </body>
+</html>
